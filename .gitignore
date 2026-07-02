@@ -1,0 +1,6 @@
+node_modules/
+database/library.db
+database/library.db-wal
+database/library.db-shm
+*.log
+.env
